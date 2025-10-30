@@ -1,0 +1,19 @@
+# Eclipse and Java build files 
+.classpath 
+.project 
+.settings/ 
+build/ 
+bin/ 
+target/ 
+ECHO is on.
+# Logs and temp files 
+*.log 
+*.tmp 
+ECHO is on.
+# IDE specific 
+/.idea/ 
+/.vscode/ 
+ECHO is on.
+# OS files 
+.DS_Store 
+Thumbs.db 
